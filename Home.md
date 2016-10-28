@@ -1,0 +1,21 @@
+**Change Log Query**
+
+	- New SQL Query
+		- SBO_SP_RETransactionNotification
+			- For blocking
+	- Update SQL Query
+		- vwAppREGetCommissionProcess
+			- Change computation of remaining_comm_release field
+		- vwAppDocStatus
+			- Added new status, TurnOver and Sold
+		- vwAppREGetCommissionProcess
+			- Fixed computation of adv_comm_application
+		- vwAppInvDownpayment, vwAppInvMiscFee, vwAppInvRemainingBalance - Fixed double entry when retrieving 
+		- vwAppREGetActivePolicy
+			- Added new field U_App_PType
+		- spAppPostDownpayment 
+			- Link to Penalty Table
+			- Added new parameter for Tran Type filtering
+			- Added new field, PaymentPaid
+		- spAppPostRemainingBalance - Link to Penalty Table
+		- spAppPostMiscFee - added new field with no value (Penalty, Penalty Day(s), Penalty Amnt)			
