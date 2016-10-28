@@ -1,5 +1,5 @@
 **Change Log Query**
-
+**ver1.0.4.3**
 	- New SQL Query
 		- SBO_SP_RETransactionNotification
 			- For blocking
